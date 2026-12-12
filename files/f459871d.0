@@ -1,3 +1,4 @@
+<<<<<<< HEAD   (6859e934b3dc13568a7a1950a4d38264c415fd2f Remove emSign Root TLS CA - G3)
 -----BEGIN CERTIFICATE-----
 MIIDlDCCAnygAwIBAgIKMfXkYgxsWO3W2DANBgkqhkiG9w0BAQsFADBnMQswCQYD
 VQQGEwJJTjETMBEGA1UECxMKZW1TaWduIFBLSTElMCMGA1UEChMcZU11ZGhyYSBU
@@ -79,3 +80,5 @@ Certificate:
         1d:15:a5:98:f7:01:81:d8:85:7d:f3:51:5c:71:88:de:ba:cc:
         1f:80:7e:4a
 SHA1 Fingerprint=8A:C7:AD:8F:73:AC:4E:C1:B5:75:4D:A5:40:F4:FC:CF:7C:B5:8E:8C
+=======
+>>>>>>> CHANGE (1b6f8273a7cadf47393a11236b475c6aeebaf902 Remove emSign Root CA - G1)
